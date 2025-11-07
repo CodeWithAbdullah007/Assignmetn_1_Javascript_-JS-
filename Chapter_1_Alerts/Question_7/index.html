@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Controlled Alerts Example</title>
+    <script>
+        function alertHead() {
+            alert("Alert from HEAD section");
+        }
+    </script>
+</head>
+<body>
+    <h1>Controlled Alert Example</h1>
+    <p>Click the buttons to see each alert separately:</p>
+
+    <button onclick="alertHead()">Show HEAD Alert</button>
+
+    <button onclick="alert('Alert BEFORE page content')">Show BODY Before Alert</button>
+
+    <h2>Some Content Here</h2>
+    <p>Paragraph inside the page.</p>
+
+    <button onclick="alert('Alert INSIDE page content')">Show BODY Inside Alert</button>
+
+</body>
+<button onclick="alert('Alert AFTER page content')">Show BODY After Alert</button>
+</html>
